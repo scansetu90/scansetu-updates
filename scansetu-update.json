@@ -1,11 +1,11 @@
 {
     "app":  "ScanSetu",
-    "version":  104,
+    "version":  106,
     "minVersion":  0,
-    "date":  "27-11-2026",
+    "date":  "28-11-2026",
     "file":  "ScanSetu Setup.exe",
-    "size":  2213888,
-    "sha256":  "d49b7284b87183e15669d3ce9c57f6000ec4783cfb5a6185840d8d73cbb3f78e",
+    "size":  2214912,
+    "sha256":  "605b8315dd63ff12c977f408031f0bd1138e7ef08b45fe1eda08918b8cce4853",
     "notes":  [
                   "Restore from a backup: bring your data back, or move ScanSetu to a new computer",
                   "Setup checklist: see what is still left to set up, with a button to go there",
@@ -16,5 +16,5 @@
                   "Purchases: teach a supplier\u0027s bill once and it is remembered",
                   "Items and parties can be read straight from Tally, with no report to export"
               ],
-    "sig":  "wExnmoEFE9Ou9uw56MeE4LSErxQmDCDzMm/dJfyeFoDht9Fi2ROZpJCkbrnnQSOpuJFtpkq/08g78FJihqMrSpLLVCn8+EwtmdH2kMwg/JCz1LDE5l5PqnxS4dGVv1mJ+4wTgwMsXEXuO3z7268DW2qcY0BbP7kFFnfu6nUJezHlhcwB7xOV3MjdBF3oZYIbTl+YFaPkYVrtoO83yTPvXNbB8uMhj2ViqqEoqNm2BezhDcgJd+lecV0GKOmViV6g2TA15K/svpYFPCiXcfvyzdMBlXfraDWoa4OiSBJUIGyBcfOKnua13lwj97AxgOBTjEb1Gtgf5MZX1DHX2XTVmw=="
+    "sig":  "qvn5ln1NOO/BAx2yN4sJoqlPRp6znbxDsXLif+uB/FCpodcx1Xyr1DnIIkIneHMm9LN684kIQp52996BSMu1k7enipM8FfvPgUZI8yp4IpMswWesD8DmtGzlk+dkmwK9Yv7FIjcbqQg4HzY4VmsQaqO+3Bpvs7qSirtf51Q+NDAWyQ+nGMI5D8a4dLk7zBidXauLovDwGCi49lql7VEMyGHKq6QveiccidyLkNkOrmce5eEibA170cLlFZY6EINmQkZV5CJmUn7Vwc3kGOKMbemrGfkYuF3rqSShNAajB541S6vqnfvWlJFcwpwJcKkALMP6Tr+U0sevgJGGYJh4Hg=="
 }
